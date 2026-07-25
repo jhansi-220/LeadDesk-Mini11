@@ -1,0 +1,16 @@
+body{
+    background:#f5f7fa;
+}
+
+.hero{
+    height:250px;
+    background:#0d6efd;
+}
+
+.card{
+    border:none;
+}
+
+textarea{
+    resize:none;
+}
